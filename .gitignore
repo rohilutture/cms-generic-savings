@@ -1,0 +1,17 @@
+# Environment files
+.env
+*.pyc
+__pycache__/
+.vscode/
+
+# Data files
+data/raw/*
+data/processed/*.parquet
+data/processed/*.zip
+
+# Output figures
+*.png
+
+# Virtual environments
+venv/
+.env/
